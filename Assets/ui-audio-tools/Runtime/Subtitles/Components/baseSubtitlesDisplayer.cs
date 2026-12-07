@@ -26,7 +26,7 @@ namespace UIAudioTools.Subtitles
             {
                 SetText(subtitles.GetLineByTime(audioSource.time));
                 if (refreshRate > 0)
-                    yield return new WaitForSeconds(refreshRate / 60);
+                    yield return new WaitForSeconds(1 / refreshRate);
                 else
                     yield return new WaitForEndOfFrame();
             }
