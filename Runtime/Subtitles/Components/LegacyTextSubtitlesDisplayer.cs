@@ -1,18 +1,16 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
 
-public class LegacyTextSubtitlesDisplayer : MonoBehaviour
+namespace UIAudioTools.Subtitles
 {
-    // Start is called before the first frame update
-    void Start()
+    public class LegacyTextSubtitlesDisplayer : baseSubtitlesDisplayer
     {
-        
-    }
+        [Header("References")]
+        [SerializeField] private Text text;
 
-    // Update is called once per frame
-    void Update()
-    {
-        
+        protected override void SetText(string textLine)
+        {
+            text.text = textLine;
+        }
     }
 }

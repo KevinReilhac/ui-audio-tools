@@ -17,10 +17,10 @@ namespace UIAudioTools.Controlls
         [SerializeField] private Image volumeIcon;
         [SerializeField] private Sprite volumeOnIcon;
         [SerializeField] private Sprite volumeOffIcon;
-        [SerializeField] private bool muteOnClickVolumeIcon = false;
         [Header("Settings")]
         [Tooltip("Save slider value in PlayerSettings (save is based on scene name and gameobject name)")]
         [SerializeField] private bool saveVolumeSliderValue = false;
+        [SerializeField] private bool muteOnClickVolumeIcon = false;
 
         private string key = null;
         private float lastUnmutedValue = 0f;
