@@ -1,18 +1,18 @@
-using System.Collections;
-using System.Collections.Generic;
+#if TMP_INSTALLED
+using TMPro;
 using UnityEngine;
 
-public class TMP_SubtitlesDisplayer : MonoBehaviour
+namespace UIAudioTools.Subtitles
 {
-    // Start is called before the first frame update
-    void Start()
+    public class TMP_SubtitlesDisplayer : baseSubtitlesDisplayer
     {
-        
-    }
+        [Header("References")]
+        [SerializeField] private TextMeshProUGUI text;
 
-    // Update is called once per frame
-    void Update()
-    {
-        
+        protected override void SetText(string textLine)
+        {
+            text.text = textLine;
+        }
     }
 }
+#endif
