@@ -126,5 +126,21 @@ namespace UIAudioTools.AudioSpectrum
                 bars.Add(rectTransform);
             }
         }
+
+#if UNITY_EDITOR
+        internal void PreviewBars()
+        {
+            if (bars.Count != barsCount)
+                UpdateBarsCount();
+
+            for (int i = 0; i < bars.Count; i++)
+            {
+                float height = UnityEngine.Random.Range(0, maxBarHeight);
+                bars[i].sizeDelta = new Vector2(bars[i].sizeDelta.x, height);
+            }
+        }
+
+
+#endif
     }
 }
