@@ -1,3 +1,4 @@
+#if TMP_INSTALLED
 using TMPro;
 using UnityEngine;
 
@@ -14,3 +15,4 @@ namespace UIAudioTools.TimeDisplay
         }
     }
 }
+#endif
