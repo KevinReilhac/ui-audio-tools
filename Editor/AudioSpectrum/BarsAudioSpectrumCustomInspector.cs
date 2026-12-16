@@ -20,8 +20,6 @@ namespace UIAudioTools.AudioSpectrum.Editors
         public override void OnInspectorGUI()
         {
             base.OnInspectorGUI();
-            if (GUILayout.Button("Refresh bar count"))
-                barsAudioSpectrum.UpdateBarsCount();
 
             if (barsCountPropertyField.intValue < 64)
             {
@@ -38,6 +36,10 @@ namespace UIAudioTools.AudioSpectrum.Editors
                 barsCountPropertyField.intValue = Mathf.NextPowerOfTwo(barsCountPropertyField.intValue);
                 serializedObject.ApplyModifiedProperties();
             }
+
+            GUILayout.Space(10);
+            if (GUILayout.Button("Preview bars"))
+                barsAudioSpectrum.PreviewBars();
         }
 
     }
