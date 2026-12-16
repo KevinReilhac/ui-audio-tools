@@ -80,7 +80,7 @@ namespace UIAudioTools.Controlls
 
         private void StopHandler()
         {
-            audioSource.Stop();
+            audioSource.Pause();
             audioSource.time = 0;
         }
 

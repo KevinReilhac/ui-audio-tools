@@ -115,7 +115,7 @@ namespace UIAudioTools.AudioSpectrum
                     typeof(RectTransform), typeof(Image)
                 );
 
-                barGO.transform.parent = barsParent.transform;
+                barGO.transform.SetParent(barsParent.transform, false);
 
                 Image image = barGO.GetComponent<Image>();
                 image.sprite = barsSprite;
