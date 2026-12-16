@@ -4,6 +4,7 @@ using UnityEngine;
 
 namespace UIAudioTools.Subtitles
 {
+    [AddComponentMenu("UI Audio Tools/Subtitles/TMP Subtitles Displayer")]
     public class TMP_SubtitlesDisplayer : baseSubtitlesDisplayer
     {
         [Header("References")]

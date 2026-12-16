@@ -3,6 +3,7 @@ using UnityEngine.UI;
 
 namespace UIAudioTools.Subtitles
 {
+    [AddComponentMenu("UI Audio Tools/Subtitles/Legacy Text Subtitles Displayer")]
     public class LegacyTextSubtitlesDisplayer : baseSubtitlesDisplayer
     {
         [Header("References")]

@@ -48,6 +48,13 @@ namespace UIAudioTools.Controlls
             value = Mathf.Clamp01(value);
             if (audioSource.clip != null && audioSource.clip.length > 0)
                 audioSource.time = audioSource.clip.length * value;
+
+            // If the audio source is stopped, we need to play and pause it to update the time correctly
+            if (IsStopped())
+            {
+                audioSource.Play();
+                audioSource.Pause();
+            }
         }
 
         private void Update()
@@ -86,6 +93,11 @@ namespace UIAudioTools.Controlls
                    EventSystem.current != null &&
                    EventSystem.current.currentSelectedGameObject == slider.gameObject &&
                    Input.GetMouseButton(0);
+        }
+
+        private bool IsStopped()
+        {
+            return !audioSource.isPlaying && audioSource.time == 0;
         }
     }
 }
